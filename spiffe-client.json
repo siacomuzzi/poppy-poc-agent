@@ -1,0 +1,6 @@
+{
+  "client_id": "https://siacomuzzi.github.io/poppy-poc-agent/spiffe-client.json",
+  "client_name": "Acme reporting agent",
+  "spiffe_id": "spiffe://acme.example/agents/reporting/reporting-agent",
+  "token_endpoint_auth_method": "spiffe_jwt"
+}
