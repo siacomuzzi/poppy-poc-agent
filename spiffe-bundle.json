@@ -1,0 +1,1 @@
+{"keys":[{"kty":"EC","crv":"P-256","x":"RV8BfvBo46apyZXodHdcPcvKRNbfQ1YdWR4DPyYsnwA","y":"J1_H0Lt2PPCUHdclwFq16MlY51aSSLfDjDglTHET7ts","kid":"4DlbO4WobdUyLcVHOUVgv6eWmZWCBkmT8UvC4J9uNAs","use":"jwt-svid"}],"spiffe_refresh_hint":300}
