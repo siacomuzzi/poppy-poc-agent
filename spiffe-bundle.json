@@ -9,14 +9,6 @@
             "x5c": [
                 "MIIBljCCAT2gAwIBAgIQAZfN+9FQyRBmNXZhF7nXpjAKBggqhkjOPQQDAjAmMRUwEwYDVQQDEwxBY21lIFJvb3QgQ0ExDTALBgNVBAoTBEFjbWUwHhcNMjYxMjAzMTMwOTQxWhcNMjcxMjAzMTMxMDQxWjAuMR0wGwYDVQQDExRBY21lIEludGVybWVkaWF0ZSBDQTENMAsGA1UEChMEQWNtZTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABDgMjan4/MbmeVXb2jIx+CimXedMr8vqON0iOiRIsXZBWhS/p/D5gcnG5zx1qyBDVYBuH9F75DebYK0OlItB2bGjRTBDMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYDVR0PAQH/BAQDAgEGMB0GA1UdDgQWBBSJV4cArtBB7zy9byb8TFyU3pss1DAKBggqhkjOPQQDAgNHADBEAiB7JyGEB45QboW1V46z8jgTDKdeqbZ6pGKnbOq4DRqZAQIgeaOwA2EOAGkK/tPH0YcL5H9281fUdP4hfxMq4cTUjis="
             ]
-        },
-        {
-            "kty": "EC",
-            "x": "RV8BfvBo46apyZXodHdcPcvKRNbfQ1YdWR4DPyYsnwA",
-            "y": "J1_H0Lt2PPCUHdclwFq16MlY51aSSLfDjDglTHET7ts",
-            "crv": "P-256",
-            "kid": "4DlbO4WobdUyLcVHOUVgv6eWmZWCBkmT8UvC4J9uNAs",
-            "use": "jwt-svid"
         }
     ],
     "spiffe_refresh_hint": 300
